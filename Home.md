@@ -6,6 +6,6 @@ Here is the URL to access the page:
 [Accident Cluster](http://mapping.chesterfield.mo.us/apps/CityGis1/accident.html)
 
 The screenshot of the page in case the link doesn't work for you:
-![https://raw.githubusercontent.com/sharif26/accident_cluster/master/Screenshot%202016-06-06%2013.47.12.png](Acc Cluster)
+![promisechains](https://cloud.githubusercontent.com/assets/5523584/15835306/f6b3ed3c-2bf4-11e6-8ca5-6ccecb00735e.png)
 
 Hope this will help to other City, State or similar data.
