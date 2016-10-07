@@ -5,6 +5,9 @@ Color indicates the cluster size: red(high), purple(medium), green(small), yello
 Here is the URL to access the page:
 [Accident Cluster](http://mapping.chesterfield.mo.us/apps/CityGis1/accident.html)
 
+It is also possible to filter the clustered map with some input filter.
+[Accident Cluster Filter](http://mapping.chesterfield.mo.us/apps/AccidentViewer/accident_filter.html)
+
 Another similar cluster is made for Work Orders system:
 [Work Order](http://mapping.chesterfield.mo.us/apps/CityGis1/wo.html)
 
