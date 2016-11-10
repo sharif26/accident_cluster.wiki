@@ -12,7 +12,7 @@ Another similar cluster is made for Work Orders system:
 [Work Order](http://mapping.chesterfield.mo.us/apps/CityGis1/wo.html)
 
 
-The main challenge of the last two system is to convert the State Coordinate system (SpatialReference=102696) to Web Mercator (SpatialReference=4326), then to Lat/Long format. project function of GeometryService is utilized for that.
+The main challenge of the last one is to convert the State Coordinate system (SpatialReference=102696) to Web Mercator (SpatialReference=4326), then to Lat/Long format. project function of GeometryService is utilized for that.
 
 The screenshot of the page in case the link doesn't work for you:
 ![promisechains](https://cloud.githubusercontent.com/assets/5523584/15835306/f6b3ed3c-2bf4-11e6-8ca5-6ccecb00735e.png)
