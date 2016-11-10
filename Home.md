@@ -11,6 +11,9 @@ It is also possible to filter the clustered map with some input filter.
 Another similar cluster is made for Work Orders system:
 [Work Order](http://mapping.chesterfield.mo.us/apps/CityGis1/wo.html)
 
+Another similar cluster is made for Work Orders system:
+[Crime Log](http://mapping.chesterfield.mo.us/apps/CityGis1/crime.html)
+
 The screenshot of the page in case the link doesn't work for you:
 ![promisechains](https://cloud.githubusercontent.com/assets/5523584/15835306/f6b3ed3c-2bf4-11e6-8ca5-6ccecb00735e.png)
 
