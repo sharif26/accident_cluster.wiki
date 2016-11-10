@@ -11,8 +11,6 @@ It is also possible to filter the clustered map with some input filter.
 Another similar cluster is made for Work Orders system:
 [Work Order](http://mapping.chesterfield.mo.us/apps/CityGis1/wo.html)
 
-Another similar cluster is made for Crime Log system:
-[Crime Log](http://mapping.chesterfield.mo.us/apps/CityGis1/crime.html)
 
 The main challenge of the last two system is to convert the State Coordinate system (SpatialReference=102696) to Web Mercator (SpatialReference=4326), then to Lat/Long format. project function of GeometryService is utilized for that.
 
