@@ -3,13 +3,13 @@ This GIS page shows accidents from 2015 to present using ARCGIS javascript API.
 This is a clustered representation of the data, so when you zoom it shows the cluster of visible viewport.
 Color indicates the cluster size: red(high), purple(medium), green(small), yellow(single).
 Here is the URL to access the page:
-[Accident Cluster](http://mapping.chesterfield.mo.us/apps/CityGis1/accident.html)
+[Accident Cluster](http://mapping.chesterfield.mo.us/apps/maptour/accident.html)
 
 It is also possible to filter the clustered map with some input filter.
-[Accident Cluster Filter](http://mapping.chesterfield.mo.us/apps/CityGis1/accident_filter.html)
+[Accident Cluster Filter](http://mapping.chesterfield.mo.us/apps/maptour/accident_filter.html)
 
 Another similar cluster is made for Work Orders system:
-[Work Order](http://mapping.chesterfield.mo.us/apps/CityGis1/wo.html)
+[Work Order](http://mapping.chesterfield.mo.us/apps/maptour/wo.html)
 
 
 The main challenge of the last one is to convert the State Coordinate system (SpatialReference=102696) to Web Mercator (SpatialReference=4326), then to Lat/Long format. project function of GeometryService is utilized for that.
